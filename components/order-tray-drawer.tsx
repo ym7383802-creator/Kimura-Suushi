@@ -108,6 +108,11 @@ export function OrderTrayDrawer({
   const [prepMinutes, setPrepMinutes] = React.useState<number>(settings.estimatedPrepMinutes);
   const closeBtnRef = React.useRef<HTMLButtonElement | null>(null);
   const proofInputRef = React.useRef<HTMLInputElement | null>(null);
+  const onCloseRef = React.useRef(onClose);
+
+  React.useLayoutEffect(() => {
+    onCloseRef.current = onClose;
+  });
 
   React.useEffect(() => {
     if (availableServiceOptions.length > 0 && !availableServiceOptions.includes(serviceType)) {
@@ -130,7 +135,7 @@ export function OrderTrayDrawer({
 
     closeBtnRef.current?.focus({ preventScroll: true });
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
+      if (event.key === "Escape") onCloseRef.current();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => {
@@ -139,7 +144,7 @@ export function OrderTrayDrawer({
       document.documentElement.style.overscrollBehavior = prevHtmlOverscroll;
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open) return null;
 

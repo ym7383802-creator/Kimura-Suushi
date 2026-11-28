@@ -735,6 +735,19 @@ function PublicStorefront() {
     setOrderLines([]);
   }, []);
 
+  const handleCloseTray = React.useCallback(() => {
+    setTrayOpen(false);
+  }, []);
+
+  const handleCloseDragonWarning = React.useCallback(() => {
+    setDragonWarningOpen(false);
+  }, []);
+
+  const handleMinimumSushiBlocked = React.useCallback((count: number) => {
+    setDragonWarningCount(count);
+    setDragonWarningOpen(true);
+  }, []);
+
   const openCategoryView = (categoryId: string) => {
     if (categoryId === "combos") {
       setSelectedCategoryId(null);
@@ -1010,7 +1023,7 @@ function PublicStorefront() {
             heading="Special sushi pieces & signature noodles."
             caption="Hover to pause a dish, flick to spin the lane, or pick a plate to inspect and order."
             speed={beltSpeed}
-            autoplay={autoplay}
+            autoplay={autoplay && !trayOpen}
             active={activePlate}
             onActiveChange={setActivePlate}
             onAdd={handleBeltAdd}
@@ -2014,7 +2027,7 @@ function PublicStorefront() {
 
       <OrderTrayDrawer
         open={trayOpen}
-        onClose={() => setTrayOpen(false)}
+        onClose={handleCloseTray}
         lines={orderLines}
         settings={settings}
         businessInfo={businessInfo}
@@ -2023,17 +2036,14 @@ function PublicStorefront() {
         onEditComboLine={handleEditComboLine}
         onClearOrder={handleClearOrder}
         onOrderSuccess={refreshMenu}
-        onMinimumSushiBlocked={(count) => {
-          setDragonWarningCount(count);
-          setDragonWarningOpen(true);
-        }}
+        onMinimumSushiBlocked={handleMinimumSushiBlocked}
       />
 
       <DragonWarningModal
         open={dragonWarningOpen}
         currentCount={dragonWarningCount}
         logoUrl={businessInfo.logoUrl}
-        onClose={() => setDragonWarningOpen(false)}
+        onClose={handleCloseDragonWarning}
       />
     </div>
   );

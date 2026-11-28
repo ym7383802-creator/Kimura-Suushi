@@ -18,6 +18,11 @@ export function DragonWarningModal({
   onClose,
 }: DragonWarningModalProps) {
   const closeButtonRef = React.useRef<HTMLButtonElement | null>(null);
+  const onCloseRef = React.useRef(onClose);
+
+  React.useLayoutEffect(() => {
+    onCloseRef.current = onClose;
+  });
 
   React.useEffect(() => {
     if (!open) return;
@@ -28,7 +33,7 @@ export function DragonWarningModal({
 
     closeButtonRef.current?.focus({ preventScroll: true });
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onClose();
+      if (event.key === "Escape") onCloseRef.current();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => {
@@ -36,7 +41,7 @@ export function DragonWarningModal({
       document.body.style.overscrollBehavior = prevBodyOverscroll;
       window.removeEventListener("keydown", onKeyDown);
     };
-  }, [open, onClose]);
+  }, [open]);
 
   if (!open) return null;
 
