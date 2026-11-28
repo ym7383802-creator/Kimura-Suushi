@@ -1,0 +1,819 @@
+{
+  "adminUsername": null,
+  "adminPasswordHash": null,
+  "sessionSecret": "615397cb8f93469ebaafaab7b317a73deb779d57b0a4cde72b168cbe32b61826",
+  "menuVersion": 10,
+  "brandVersion": 8,
+  "categories": [
+    {
+      "id": "combos",
+      "name": "Combo Selection",
+      "subtitle": "اختار بوكسك قطعة بقطعة",
+      "group": "top",
+      "coverImage": "/src/assets/images/combo_kimura_box_1795699927136.jpg",
+      "dishes": [
+        {
+          "id": "combo-mini-box",
+          "name": "Mini Box",
+          "piecesInfo": "6 قطع",
+          "image": "/src/assets/images/combo_mini_box_1795699926860.jpg",
+          "priceDisplay": "150",
+          "variants": [
+            {
+              "label": "6 قطع",
+              "price": 150
+            }
+          ],
+          "available": true,
+          "stock": 24,
+          "comboConfig": {
+            "requiredPieces": 6,
+            "exactPiecePrice": 30,
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-solo-box",
+          "name": "Solo Box",
+          "piecesInfo": "10 قطع",
+          "image": "/src/assets/images/combo_solo_box_1795700046654.jpg",
+          "priceDisplay": "250",
+          "variants": [
+            {
+              "label": "10 قطع",
+              "price": 250
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 10,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-tokyo-box",
+          "name": "Tokyo Box",
+          "piecesInfo": "12 قطعة",
+          "image": "/src/assets/images/combo_tokyo_box_1795699926727.jpg",
+          "priceDisplay": "290",
+          "variants": [
+            {
+              "label": "12 قطعة",
+              "price": 290
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 12,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-classic-box",
+          "name": "Classic Box",
+          "piecesInfo": "16 قطعة",
+          "image": "/src/assets/images/combo_classic_box_1795699927140.jpg",
+          "priceDisplay": "430",
+          "variants": [
+            {
+              "label": "16 قطعة",
+              "price": 430
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 16,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-double-box",
+          "name": "Double Box",
+          "piecesInfo": "20 قطعة",
+          "image": "/src/assets/images/combo_double_box_1795699927185.jpg",
+          "priceDisplay": "490",
+          "variants": [
+            {
+              "label": "20 قطعة",
+              "price": 490
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 20,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-kimura-box",
+          "name": "Kimura Box",
+          "piecesInfo": "24 قطعة",
+          "image": "/src/assets/images/combo_kimura_box_1795699927136.jpg",
+          "priceDisplay": "550",
+          "variants": [
+            {
+              "label": "24 قطعة",
+              "price": 550
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 24,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-samurai-box",
+          "name": "Samurai Box",
+          "piecesInfo": "30 قطعة",
+          "image": "/src/assets/images/combo_samurai_box_1795699927736.jpg",
+          "priceDisplay": "700",
+          "variants": [
+            {
+              "label": "30 قطعة",
+              "price": 700
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 30,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-friends-box",
+          "name": "Friends Box",
+          "piecesInfo": "36 قطعة",
+          "image": "/src/assets/images/combo_friends_box_1795699926903.jpg",
+          "priceDisplay": "850",
+          "variants": [
+            {
+              "label": "36 قطعة",
+              "price": 850
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 36,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-family-box",
+          "name": "Family Box",
+          "piecesInfo": "50 قطعة",
+          "image": "/src/assets/images/combo_family_box_1795699927653.jpg",
+          "priceDisplay": "1,100",
+          "variants": [
+            {
+              "label": "50 قطعة",
+              "price": 1100
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 50,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        },
+        {
+          "id": "combo-party-box",
+          "name": "Party Box",
+          "piecesInfo": "70 قطعة",
+          "image": "/src/assets/images/combo_party_box_1795699986868.jpg",
+          "priceDisplay": "1,500",
+          "variants": [
+            {
+              "label": "70 قطعة",
+              "price": 1500
+            }
+          ],
+          "available": true,
+          "stock": 25,
+          "comboConfig": {
+            "requiredPieces": 70,
+            "minRawSpecial": 4,
+            "minFriedSpecial": 4,
+            "remainingCategoryId": "old-menu",
+            "allowedCategoryIds": [
+              "raw-special-rolls",
+              "fried-special-rolls",
+              "old-menu"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kimura-noodles",
+      "name": "KIMURA NOODLES",
+      "subtitle": "Original · Spicy · Extra Spicy",
+      "group": "top",
+      "coverImage": "/src/assets/images/cat_noodles_1795001031049.jpg",
+      "dishes": [
+        {
+          "id": "noodles-chicken",
+          "name": "Chicken Noodles – نودلز فراخ",
+          "description": "نودلز مع قطع الفراخ، خضار سوتيه، صويا صوص، ترياكي وسمسم.",
+          "piecesInfo": "Original · Spicy · Extra Spicy",
+          "image": "/src/assets/images/chicken_noodles_bowl_1795868106369.jpg",
+          "priceDisplay": "150",
+          "variants": [
+            {
+              "label": "Original – عادي",
+              "price": 150
+            },
+            {
+              "label": "Spicy – حراق 🌶️",
+              "price": 150
+            },
+            {
+              "label": "Extra Spicy – حراق جدًا 🌶️🌶️",
+              "price": 150
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "noodles-beef",
+          "name": "Beef Noodles – نودلز لحمة",
+          "description": "نودلز مع شرائح اللحمة، فلفل ألوان، بصل وصوص كيمورا الخاص.",
+          "piecesInfo": "Original · Spicy · Extra Spicy",
+          "image": "/src/assets/images/noodles_beef_1795699865758.jpg",
+          "priceDisplay": "180",
+          "variants": [
+            {
+              "label": "Original – عادي",
+              "price": 180
+            },
+            {
+              "label": "Spicy – حراق 🌶️",
+              "price": 180
+            },
+            {
+              "label": "Extra Spicy – حراق جدًا 🌶️🌶️",
+              "price": 180
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "noodles-shrimp",
+          "name": "Shrimp Noodles – نودلز جمبري",
+          "description": "نودلز مع الجمبري، خضار سوتيه، صوص آسيوي وسمسم.",
+          "piecesInfo": "Original · Spicy · Extra Spicy",
+          "image": "/src/assets/images/noodles_shrimp_1795699865212.jpg",
+          "priceDisplay": "200",
+          "variants": [
+            {
+              "label": "Original – عادي",
+              "price": 200
+            },
+            {
+              "label": "Spicy – حراق 🌶️",
+              "price": 200
+            },
+            {
+              "label": "Extra Spicy – حراق جدًا 🌶️🌶️",
+              "price": 200
+            }
+          ],
+          "available": true,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "raw-special-rolls",
+      "name": "Raw Special Rolls",
+      "subtitle": "Special Pieces · رو سبيشيال رولز",
+      "group": "special-pieces",
+      "coverImage": "/src/assets/images/raw_salmon_lava_1795699866308.jpg",
+      "dishes": [
+        {
+          "id": "raw-salmon-lava",
+          "name": "Salmon Lava Roll – سالمون لافا",
+          "description": "سالمون، أفوكادو، كريم تشيز، وتوبينج سالمون مع سبايسي مايو.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/raw_salmon_lava_1795699866308.jpg",
+          "priceDisplay": "40",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 40
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "raw-rainbow-roll",
+          "name": "Rainbow Roll – رينبو رول",
+          "description": "كراب، خيار، أفوكادو، وتوبينج سالمون وتونة وجمبري مطهي.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/raw_rainbow_roll_1795699866486.jpg",
+          "priceDisplay": "45",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 45
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "raw-spicy-tuna",
+          "name": "Spicy Tuna Roll – سبايسي تونا",
+          "description": "تونة، خيار، سبايسي مايو، وسمسم.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/raw_spicy_tuna_1795699867141.jpg",
+          "priceDisplay": "35",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 35
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "raw-green-dragon",
+          "name": "Green Dragon – جرين دراجون",
+          "description": "جمبري تمبورا، كريم تشيز، وتوبينج أفوكادو وصوص أوناجي.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/sushi_dragon_roll_1795000107444.jpg",
+          "priceDisplay": "35",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 35
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "raw-crab-volcano",
+          "name": "Crab Volcano – كراب فولكانو",
+          "description": "جمبري، خيار، وتوبينج ميكس كراب وسبايسي مايو.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/raw_crab_volcano_1795699866596.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "fried-special-rolls",
+      "name": "Fried Special Rolls",
+      "subtitle": "Special Pieces · فرايد سبيشيال رولز",
+      "group": "special-pieces",
+      "coverImage": "/src/assets/images/fried_kimura_special_1795699867236.jpg",
+      "dishes": [
+        {
+          "id": "fried-fire-roll",
+          "name": "Fire Roll – فاير رول",
+          "description": "جمبري، كريم تشيز، شيتوس حار، وهوت صوص.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/fried_fire_roll_1795699867021.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "fried-kimura-special",
+          "name": "Kimura Special – كيمورا سبيشيال",
+          "description": "جمبري، كراب، كريم تشيز، وتوبينج كراب مع صوص كيمورا الخاص.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/fried_kimura_special_1795699867236.jpg",
+          "priceDisplay": "35",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 35
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "fried-cheese-bomb",
+          "name": "Cheese Bomb – تشيز بومب",
+          "description": "جمبري، موتزاريلا، كريم تشيز، وصوص شيدر.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/fried_cheese_bomb_1795699867791.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "fried-crunchy-monster",
+          "name": "Crunchy Monster – كرانشي مونستر",
+          "description": "جمبري، كراب، كريم تشيز، وكريسبي أونيون مع ترياكي صوص.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/fried_crunchy_monster_1795699869339.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "fried-salmon-bomb",
+          "name": "Salmon Bomb – سالمون بومب",
+          "description": "سالمون، كريم تشيز، وصوص سبايسي وأوناجي.",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/fried_salmon_bomb_1795699867772.jpg",
+          "priceDisplay": "40",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 40
+            }
+          ],
+          "available": true,
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "old-menu",
+      "name": "Old Menu",
+      "subtitle": "القطع الفردية الأصلية (Raw Rolls & Fried Rolls)",
+      "group": "bottom",
+      "coverImage": "/src/assets/images/old_menu_cover_1795699864197.jpg",
+      "dishes": [
+        {
+          "id": "old-philadelphia-roll",
+          "name": "Philadelphia Roll",
+          "description": "Raw Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_philadelphia_roll_1795699868310.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-california-roll",
+          "name": "California Roll",
+          "description": "Raw Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/sushi_california_roll_1795000105866.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-cheetos-roll",
+          "name": "Cheetos Roll",
+          "description": "Raw Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_cheetos_roll_1795699986710.jpg",
+          "priceDisplay": "25",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 25
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-tiger-shrimp-roll",
+          "name": "Tiger Shrimp Roll",
+          "description": "Raw Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_tiger_shrimp_roll_1795699987192.jpg",
+          "priceDisplay": "25",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 25
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-golden-roll",
+          "name": "Golden Roll",
+          "description": "Raw Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_golden_roll_1795699986685.jpg",
+          "priceDisplay": "25",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 25
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-spicy-crab-roll",
+          "name": "Spicy Crab Roll",
+          "description": "Raw Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_spicy_crab_roll_1795699928110.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-godzilla-roll",
+          "name": "Godzilla Roll",
+          "description": "Fried Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_godzilla_roll_1795699928842.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-spicy-lemon-roll",
+          "name": "Spicy Lemon Roll",
+          "description": "Fried Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_spicy_lemon_roll_1795699873891.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-volcano-roll",
+          "name": "Volcano Roll",
+          "description": "Fried Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_volcano_roll_1795699927749.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        },
+        {
+          "id": "old-spider-roll",
+          "name": "Spider Roll",
+          "description": "Fried Rolls · Old Menu",
+          "piecesInfo": "1 pc",
+          "image": "/src/assets/images/old_spider_roll_1795699926693.jpg",
+          "priceDisplay": "30",
+          "variants": [
+            {
+              "label": "1 pc",
+              "price": 30
+            }
+          ],
+          "available": true,
+          "stock": 25
+        }
+      ]
+    }
+  ],
+  "offers": [],
+  "orders": [
+    {
+      "id": "KS-1001",
+      "createdAt": "2026-11-27T12:49:37.820Z",
+      "updatedAt": "2026-11-27T12:49:37.820Z",
+      "status": "pending",
+      "serviceType": "Delivery · Local Order",
+      "customerName": "Yousef Mohamed",
+      "customerPhone": "01090876568",
+      "deliveryAddress": "المنصوره",
+      "notes": "جيهان",
+      "items": [
+        {
+          "dishId": "combo-mini-box",
+          "dishName": "Mini Box",
+          "categoryName": "Combo Selection",
+          "variantLabel": "6 pcs custom",
+          "unitPrice": 150,
+          "quantity": 1,
+          "selectedPieces": [
+            {
+              "dishId": "raw-crab-volcano",
+              "dishName": "Crab Volcano – كراب فولكانو",
+              "unitPrice": 30
+            },
+            {
+              "dishId": "raw-crab-volcano",
+              "dishName": "Crab Volcano – كراب فولكانو",
+              "unitPrice": 30
+            },
+            {
+              "dishId": "raw-crab-volcano",
+              "dishName": "Crab Volcano – كراب فولكانو",
+              "unitPrice": 30
+            },
+            {
+              "dishId": "raw-crab-volcano",
+              "dishName": "Crab Volcano – كراب فولكانو",
+              "unitPrice": 30
+            },
+            {
+              "dishId": "raw-crab-volcano",
+              "dishName": "Crab Volcano – كراب فولكانو",
+              "unitPrice": 30
+            },
+            {
+              "dishId": "raw-crab-volcano",
+              "dishName": "Crab Volcano – كراب فولكانو",
+              "unitPrice": 30
+            }
+          ]
+        }
+      ],
+      "subtotal": 150,
+      "deliveryFee": 0,
+      "total": 150,
+      "paymentMethod": "cash_on_delivery",
+      "paymentStatus": "cash_due",
+      "whatsappDelivery": {
+        "status": "manual_link_required",
+        "recipient": "201155412188",
+        "waMeUrl": "https://wa.me/201155412188?text=*Kimura%20Sushi%20%E2%80%94%20%D8%B7%D9%84%D8%A8%20%D8%AC%D8%AF%D9%8A%D8%AF%20(KS-1001)*%0A%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%3A%20Delivery%20%C2%B7%20Local%20Order%0A%D8%A7%D8%B3%D9%85%20%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84%3A%20Yousef%20Mohamed%0A%D8%B1%D9%82%D9%85%20%D9%87%D8%A7%D8%AA%D9%81%20%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84%3A%2001090876568%0A%D8%B9%D9%86%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%AA%D9%88%D8%B5%D9%8A%D9%84%3A%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%D9%87%0A%0A*%D8%A7%D9%84%D8%A3%D8%B5%D9%86%D8%A7%D9%81%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%3A*%0A1.%201%C3%97%20Mini%20Box%20(6%20pcs%20custom)%20%E2%80%94%20150%20EGP%0A%20%20%20%D9%85%D8%AD%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D9%83%D8%B3%20(6%20%D9%82%D8%B7%D8%B9%D8%A9)%3A%20%231%20Crab%20Volcano%20%E2%80%93%20%D9%83%D8%B1%D8%A7%D8%A8%20%D9%81%D9%88%D9%84%D9%83%D8%A7%D9%86%D9%88%D8%8C%20%232%20Crab%20Volcano%20%E2%80%93%20%D9%83%D8%B1%D8%A7%D8%A8%20%D9%81%D9%88%D9%84%D9%83%D8%A7%D9%86%D9%88%D8%8C%20%233%20Crab%20Volcano%20%E2%80%93%20%D9%83%D8%B1%D8%A7%D8%A8%20%D9%81%D9%88%D9%84%D9%83%D8%A7%D9%86%D9%88%D8%8C%20%234%20Crab%20Volcano%20%E2%80%93%20%D9%83%D8%B1%D8%A7%D8%A8%20%D9%81%D9%88%D9%84%D9%83%D8%A7%D9%86%D9%88%D8%8C%20%235%20Crab%20Volcano%20%E2%80%93%20%D9%83%D8%B1%D8%A7%D8%A8%20%D9%81%D9%88%D9%84%D9%83%D8%A7%D9%86%D9%88%D8%8C%20%236%20Crab%20Volcano%20%E2%80%93%20%D9%83%D8%B1%D8%A7%D8%A8%20%D9%81%D9%88%D9%84%D9%83%D8%A7%D9%86%D9%88%0A%0A%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%20%D8%A7%D9%84%D9%81%D8%B1%D8%B9%D9%8A%3A%20150%20EGP%0A*%D8%A7%D9%84%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%3A%20150%20EGP*%0A%D8%B7%D8%B1%D9%8A%D9%82%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%3A%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%0A%D8%AD%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%3A%20%D8%A7%D9%84%D8%AF%D9%81%D8%B9%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%84%D8%A7%D9%85%0A%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84%3A%20%D8%AC%D9%8A%D9%87%D8%A7%D9%86"
+      }
+    }
+  ],
+  "settings": {
+    "orderingEnabled": true,
+    "closedMessage": "Online ordering is temporarily paused. Please call us directly.",
+    "dineInEnabled": true,
+    "takeawayEnabled": true,
+    "deliveryEnabled": true,
+    "estimatedPrepMinutes": 25,
+    "deliveryFeeEgp": 0,
+    "minimumOrderEgp": 0
+  },
+  "businessInfo": {
+    "businessName": "Kimura Sushi",
+    "slogan": "",
+    "logoUrl": "/assets/kimura-dragon-logo.png",
+    "aboutUs": "",
+    "chefName": "",
+    "chefInstagramUrl": "",
+    "chefPhotoUrl": "",
+    "instagramHandle": "@kimurasushi2025",
+    "instagramUrl": "https://www.instagram.com/kimurasushi2025?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==",
+    "facebookUrl": "",
+    "tiktokUrl": "https://www.tiktok.com/@kimurasushi1",
+    "phone": "01155412188",
+    "whatsapp": "01155412188",
+    "vodafoneCashNumber": "01155412188",
+    "instaPayIdentifier": "01155412188",
+    "email": "",
+    "businessHours": "",
+    "deliveryInfo": "",
+    "branches": [
+      {
+        "id": "branch-mansoura",
+        "name": "المنصورة | Mansoura",
+        "address": "",
+        "phone": "01155412188",
+        "whatsapp": "01155412188",
+        "mapsUrl": ""
+      },
+      {
+        "id": "branch-ras-el-bar",
+        "name": "رأس البر | Ras El Bar",
+        "address": "",
+        "phone": "01155412188",
+        "whatsapp": "01155412188",
+        "mapsUrl": ""
+      }
+    ]
+  },
+  "nextOrderNumber": 1002
+}
